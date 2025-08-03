@@ -1,0 +1,27 @@
+
+
+header {
+  background-color: #735032;
+  color: #1C180E;
+  
+  /* background-image: conic-gradient(from 90deg, #f6ead0, #dac29a, #735032); */
+ 
+  font-weight: 400;
+  font-style: normal;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+header img {
+  width: 290px;
+}
+
+header h1 {
+  max-width: 360px;
+  text-align: center;
+  text-shadow: 1px 1px 3px #dac29a;
+  font-size: 2.5rem;
+}
