@@ -1,5 +1,3 @@
-
-
 header {
   background-color: #735032;
   color: #1C180E;
@@ -12,7 +10,9 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-wrap: wrap;
   gap: 15px;
+  padding: 0 2.5rem;
 }
 
 header img {

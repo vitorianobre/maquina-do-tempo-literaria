@@ -1,14 +1,14 @@
 import Header from './components/Header'
+import ControlRoom from './components/form/ControlRoom'
 
 import './App.css'
 
 function App() {
-  
 
   return (
     <>
       <Header />
-      <p>Sala de controle (selecionar ano)</p>
+      <ControlRoom />
       <p>Livros | Acontecimentos históricos</p>
     </>
   )

@@ -1,0 +1,86 @@
+.control-container {
+  background-color:  #f6ead0;
+  padding: 1.5rem 2.5rem;
+}
+
+.control-container h2 {
+  margin-bottom: 5px;
+}
+
+.control-container form {
+  background-color: #dac29a;
+  padding: 15px;
+
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 2px 2px 5px #00000046;
+}
+
+.input-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  font-size: 1.2rem;
+}
+
+.input-number input {
+  text-align: center;
+  font-weight: 700;
+}
+
+.time-slider {
+  width: 600px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.time-slider input {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 12px;
+  background: #735032;
+  outline: none;
+  -webkit-transition: .2s;
+  transition: opacity .2s;
+  border-radius: 5px;
+}
+
+.time-slider input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #1C180E;
+  cursor: pointer;
+  border-radius: 50%;
+  border: 3px solid #C8A66A;
+}
+
+.year-label {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.control-container form button {
+  background-color: #735032;
+  color: #1C180E;
+  text-shadow: 1px 1px 3px #dac29a;
+  width: 180px;
+  height: 160px;
+  border-radius: 50%;
+  font-family: "Libertinus Sans", sans-serif;
+  font-size: 1.3rem;
+  border: 10px solid #C8A66A;
+  transition: .5s;
+  cursor: pointer;
+}
+
+.control-container form button:hover {
+  border: 10px solid #735032;
+  background-color: #C8A66A;
+}
